@@ -1,0 +1,15 @@
+{
+  "version": "3.9.12",
+  "sources": {
+    "x86_64-linux": {
+      "url": "https://github.com/INCY-DEV/incy-platforms/releases/download/desktop-v3.9.12/incy-linux-x64.pkg.tar.zst",
+      "hash": "sha256-xLXrWDsqtwENXJoUTRCdsmVR2ANmr9DqSUQVBlFH1Sc=",
+      "skikoArch": "x64"
+    },
+    "aarch64-linux": {
+      "url": "https://github.com/INCY-DEV/incy-platforms/releases/download/desktop-v3.9.12/incy-linux-arm64.pkg.tar.zst",
+      "hash": "sha256-Hdj6J6SsaYK1BqM7Haxuniwh9susTaMqRd0jY+Xb91k=",
+      "skikoArch": "arm64"
+    }
+  }
+}
